@@ -2,7 +2,7 @@
   "slate_info": {
     "league": "NFL",
     "week": 10,
-    "last_updated": "2026-12-07T12:49:56Z"
+    "last_updated": "2026-12-07T16:49:25Z"
   },
   "games": [
     {
@@ -14,9 +14,9 @@
       "kickoff_local_hour": 17,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 45.0,
-        "wind_mph": 8.4,
-        "pressure_hpa": 1025.5,
+        "temperature_f": 45.5,
+        "wind_mph": 8.0,
+        "pressure_hpa": 1026.5,
         "is_dome": false,
         "elevation_m": 4
       },
@@ -52,7 +52,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": 6.5,
-          "base_odds_over": -105,
+          "base_odds_over": -115,
           "base_odds_under": -110,
           "alt_line": 4.0,
           "alt_odds_over": -165
@@ -64,7 +64,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": -6.5,
-          "base_odds_over": -115,
+          "base_odds_over": -105,
           "base_odds_under": -110,
           "alt_line": -9.0,
           "alt_odds_over": -165
@@ -92,9 +92,9 @@
       "kickoff_local_hour": 20,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 57.8,
-        "wind_mph": 13.2,
-        "pressure_hpa": 990.1,
+        "temperature_f": 62.2,
+        "wind_mph": 11.6,
+        "pressure_hpa": 985.5,
         "is_dome": false,
         "elevation_m": 78
       },
@@ -170,9 +170,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 40.1,
-        "wind_mph": 27.6,
-        "pressure_hpa": 989.2,
+        "temperature_f": 41.0,
+        "wind_mph": 22.6,
+        "pressure_hpa": 992.0,
         "is_dome": false,
         "elevation_m": 177
       },
@@ -232,8 +232,8 @@
           "projected_mean_mu": 42.5,
           "projected_variance_sigma2": 0,
           "base_line": 36.5,
-          "base_odds_over": -110,
-          "base_odds_under": -110,
+          "base_odds_over": -120,
+          "base_odds_under": 100,
           "alt_line": 32.0,
           "alt_odds_over": -165
         }
@@ -248,9 +248,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 60.9,
-        "wind_mph": 9.3,
-        "pressure_hpa": 1002.0,
+        "temperature_f": 56.7,
+        "wind_mph": 16.5,
+        "pressure_hpa": 1007.6,
         "is_dome": false,
         "elevation_m": 10
       },
@@ -326,9 +326,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 65.2,
-        "wind_mph": 9.4,
-        "pressure_hpa": 984.8,
+        "temperature_f": 67.3,
+        "wind_mph": 8.9,
+        "pressure_hpa": 987.2,
         "is_dome": false,
         "elevation_m": 215
       },
@@ -404,9 +404,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 75.6,
-        "wind_mph": 2.3,
-        "pressure_hpa": 1017.7,
+        "temperature_f": 84.3,
+        "wind_mph": 6.9,
+        "pressure_hpa": 1016.6,
         "is_dome": false,
         "elevation_m": 3
       },
@@ -442,7 +442,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": -17.5,
-          "base_odds_over": -110,
+          "base_odds_over": 100,
           "base_odds_under": -110,
           "alt_line": -20.0,
           "alt_odds_over": -165
@@ -454,21 +454,21 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": 17.5,
-          "base_odds_over": -110,
+          "base_odds_over": -120,
           "base_odds_under": -110,
           "alt_line": 15.0,
           "alt_odds_over": -165
         },
         {
-          "player": "CHI@MIA Total (O 42.5) (CHI @ MIA)",
+          "player": "CHI@MIA Total (U 43.5) (CHI @ MIA)",
           "market_type": "total",
           "model_win_prob": 0.52,
           "projected_mean_mu": 42.5,
           "projected_variance_sigma2": 0,
-          "base_line": 42.5,
-          "base_odds_over": -110,
-          "base_odds_under": -110,
-          "alt_line": 38.0,
+          "base_line": 43.5,
+          "base_odds_over": -116,
+          "base_odds_under": -104,
+          "alt_line": 48.0,
           "alt_odds_over": -165
         }
       ]
@@ -482,9 +482,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 41.6,
-        "wind_mph": 11.8,
-        "pressure_hpa": 998.3,
+        "temperature_f": 39.0,
+        "wind_mph": 9.2,
+        "pressure_hpa": 1002.2,
         "is_dome": false,
         "elevation_m": 148
       },
@@ -520,7 +520,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": 1.5,
-          "base_odds_over": -112,
+          "base_odds_over": -105,
           "base_odds_under": -110,
           "alt_line": -1.0,
           "alt_odds_over": -165
@@ -532,7 +532,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": -1.5,
-          "base_odds_over": -108,
+          "base_odds_over": -115,
           "base_odds_under": -110,
           "alt_line": -4.0,
           "alt_odds_over": -165
@@ -544,8 +544,8 @@
           "projected_mean_mu": 42.7,
           "projected_variance_sigma2": 0,
           "base_line": 48.5,
-          "base_odds_over": -112,
-          "base_odds_under": -108,
+          "base_odds_over": -108,
+          "base_odds_under": -112,
           "alt_line": 53.0,
           "alt_odds_over": -165
         }
@@ -560,9 +560,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 64.5,
-        "wind_mph": 13.2,
-        "pressure_hpa": 999.2,
+        "temperature_f": 61.7,
+        "wind_mph": 16.0,
+        "pressure_hpa": 1000.8,
         "is_dome": false,
         "elevation_m": 2
       },
@@ -592,27 +592,27 @@
       },
       "props_board": [
         {
-          "player": "DEN Spread (-3.5) (DEN @ NYJ)",
+          "player": "DEN Spread (-3.0) (DEN @ NYJ)",
           "market_type": "spread",
           "model_win_prob": 0.5007,
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
-          "base_line": -3.5,
-          "base_odds_over": -105,
+          "base_line": -3.0,
+          "base_odds_over": -110,
           "base_odds_under": -110,
-          "alt_line": -6.0,
+          "alt_line": -5.5,
           "alt_odds_over": -165
         },
         {
-          "player": "NYJ Spread (+3.5) (NYJ vs DEN)",
+          "player": "NYJ Spread (+3.0) (NYJ vs DEN)",
           "market_type": "spread",
           "model_win_prob": 0.4993,
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
-          "base_line": 3.5,
-          "base_odds_over": -115,
+          "base_line": 3.0,
+          "base_odds_over": -110,
           "base_odds_under": -110,
-          "alt_line": 1.0,
+          "alt_line": 0.5,
           "alt_odds_over": -165
         },
         {
@@ -640,7 +640,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 987.9,
+        "pressure_hpa": 991.3,
         "is_dome": true,
         "elevation_m": 183
       },
@@ -716,9 +716,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 61.8,
-        "wind_mph": 12.7,
-        "pressure_hpa": 995.4,
+        "temperature_f": 56.9,
+        "wind_mph": 19.0,
+        "pressure_hpa": 1000.8,
         "is_dome": false,
         "elevation_m": 60
       },
@@ -748,27 +748,27 @@
       },
       "props_board": [
         {
-          "player": "HOU Spread (-3.0) (HOU @ WAS)",
+          "player": "HOU Spread (-3.5) (HOU @ WAS)",
           "market_type": "spread",
           "model_win_prob": 0.4994,
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
-          "base_line": -3.0,
-          "base_odds_over": -115,
+          "base_line": -3.5,
+          "base_odds_over": -105,
           "base_odds_under": -110,
-          "alt_line": -5.5,
+          "alt_line": -6.0,
           "alt_odds_over": -165
         },
         {
-          "player": "WAS Spread (+3.0) (WAS vs HOU)",
+          "player": "WAS Spread (+3.5) (WAS vs HOU)",
           "market_type": "spread",
           "model_win_prob": 0.5006,
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
-          "base_line": 3.0,
-          "base_odds_over": -105,
+          "base_line": 3.5,
+          "base_odds_over": -115,
           "base_odds_under": -110,
-          "alt_line": 0.5,
+          "alt_line": 1.0,
           "alt_odds_over": -165
         },
         {
@@ -794,9 +794,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 63.8,
-        "wind_mph": 12.9,
-        "pressure_hpa": 1000.8,
+        "temperature_f": 59.1,
+        "wind_mph": 17.5,
+        "pressure_hpa": 1004.8,
         "is_dome": false,
         "elevation_m": 12
       },
@@ -832,7 +832,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": 3.5,
-          "base_odds_over": -115,
+          "base_odds_over": -120,
           "base_odds_under": -110,
           "alt_line": 1.0,
           "alt_odds_over": -165
@@ -844,21 +844,21 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": -3.5,
-          "base_odds_over": -105,
+          "base_odds_over": 100,
           "base_odds_under": -110,
           "alt_line": -6.0,
           "alt_odds_over": -165
         },
         {
-          "player": "IND@PHI Total (U 43.5) (IND @ PHI)",
+          "player": "IND@PHI Total (O 42.5) (IND @ PHI)",
           "market_type": "total",
           "model_win_prob": 0.52,
           "projected_mean_mu": 42.6,
           "projected_variance_sigma2": 0,
-          "base_line": 43.5,
-          "base_odds_over": -115,
-          "base_odds_under": -105,
-          "alt_line": 48.0,
+          "base_line": 42.5,
+          "base_odds_over": -105,
+          "base_odds_under": -115,
+          "alt_line": 38.0,
           "alt_odds_over": -165
         }
       ]
@@ -874,7 +874,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 944.7,
+        "pressure_hpa": 945.8,
         "is_dome": true,
         "elevation_m": 610
       },
@@ -910,7 +910,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": -3.5,
-          "base_odds_over": -114,
+          "base_odds_over": 100,
           "base_odds_under": -110,
           "alt_line": -6.0,
           "alt_odds_over": -165
@@ -922,7 +922,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": 3.5,
-          "base_odds_over": -106,
+          "base_odds_over": -120,
           "base_odds_under": -110,
           "alt_line": 1.0,
           "alt_odds_over": -165
@@ -950,9 +950,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 38.9,
-        "wind_mph": 1.8,
-        "pressure_hpa": 1023.3,
+        "temperature_f": 43.9,
+        "wind_mph": 0.5,
+        "pressure_hpa": 1024.6,
         "is_dome": false,
         "elevation_m": 7
       },
@@ -982,27 +982,27 @@
       },
       "props_board": [
         {
-          "player": "LAR Spread (+4.5) (LAR @ SF)",
+          "player": "LAR Spread (+5.5) (LAR @ SF)",
           "market_type": "spread",
           "model_win_prob": 0.4993,
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
-          "base_line": 4.5,
-          "base_odds_over": -116,
+          "base_line": 5.5,
+          "base_odds_over": -110,
           "base_odds_under": -110,
-          "alt_line": 2.0,
+          "alt_line": 3.0,
           "alt_odds_over": -165
         },
         {
-          "player": "SF Spread (-4.5) (SF vs LAR)",
+          "player": "SF Spread (-5.5) (SF vs LAR)",
           "market_type": "spread",
           "model_win_prob": 0.5007,
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
-          "base_line": -4.5,
-          "base_odds_over": -104,
+          "base_line": -5.5,
+          "base_odds_over": -110,
           "base_odds_under": -110,
-          "alt_line": -7.0,
+          "alt_line": -8.0,
           "alt_odds_over": -165
         },
         {
@@ -1028,9 +1028,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 45.0,
-        "wind_mph": 8.4,
-        "pressure_hpa": 1025.5,
+        "temperature_f": 45.5,
+        "wind_mph": 8.0,
+        "pressure_hpa": 1026.5,
         "is_dome": false,
         "elevation_m": 4
       },
@@ -1106,9 +1106,9 @@
       "kickoff_local_hour": 19,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 31.3,
-        "wind_mph": 10.4,
-        "pressure_hpa": 990.7,
+        "temperature_f": 34.4,
+        "wind_mph": 11.8,
+        "pressure_hpa": 993.8,
         "is_dome": false,
         "elevation_m": 195
       },
@@ -1184,9 +1184,9 @@
       "kickoff_local_hour": 20,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 72.3,
-        "wind_mph": 8.7,
-        "pressure_hpa": 1016.0,
+        "temperature_f": 77.0,
+        "wind_mph": 9.3,
+        "pressure_hpa": 1015.0,
         "is_dome": false,
         "elevation_m": 5
       },
