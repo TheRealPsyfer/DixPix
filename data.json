@@ -2,7 +2,7 @@
   "slate_info": {
     "league": "NFL",
     "week": 10,
-    "last_updated": "2026-12-08T16:54:36Z"
+    "last_updated": "2026-12-08T20:40:16Z"
   },
   "games": [
     {
@@ -14,8 +14,8 @@
       "kickoff_local_hour": 20,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 43.2,
-        "wind_mph": 9.8,
+        "temperature_f": 44.2,
+        "wind_mph": 8.4,
         "pressure_hpa": 1007.6,
         "is_dome": false,
         "elevation_m": 78
@@ -92,9 +92,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 40.1,
-        "wind_mph": 14.1,
-        "pressure_hpa": 998.7,
+        "temperature_f": 45.7,
+        "wind_mph": 13.3,
+        "pressure_hpa": 997.7,
         "is_dome": false,
         "elevation_m": 177
       },
@@ -148,15 +148,15 @@
           "alt_odds_over": -165
         },
         {
-          "player": "ATL@CLE Total (O 36.5) (ATL @ CLE)",
+          "player": "ATL@CLE Total (O 35.5) (ATL @ CLE)",
           "market_type": "total",
           "model_win_prob": 0.68,
           "projected_mean_mu": 42.5,
           "projected_variance_sigma2": 0,
-          "base_line": 36.5,
-          "base_odds_over": -110,
-          "base_odds_under": -110,
-          "alt_line": 32.0,
+          "base_line": 35.5,
+          "base_odds_over": -115,
+          "base_odds_under": -105,
+          "alt_line": 31.0,
           "alt_odds_over": -165
         }
       ]
@@ -170,9 +170,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 45.7,
-        "wind_mph": 6.7,
-        "pressure_hpa": 1023.2,
+        "temperature_f": 50.8,
+        "wind_mph": 6.2,
+        "pressure_hpa": 1021.7,
         "is_dome": false,
         "elevation_m": 10
       },
@@ -248,9 +248,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 49.7,
-        "wind_mph": 5.4,
-        "pressure_hpa": 996.8,
+        "temperature_f": 58.0,
+        "wind_mph": 3.1,
+        "pressure_hpa": 996.3,
         "is_dome": false,
         "elevation_m": 215
       },
@@ -326,9 +326,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 82.6,
-        "wind_mph": 2.7,
-        "pressure_hpa": 1018.3,
+        "temperature_f": 83.2,
+        "wind_mph": 7.4,
+        "pressure_hpa": 1016.6,
         "is_dome": false,
         "elevation_m": 3
       },
@@ -382,15 +382,15 @@
           "alt_odds_over": -165
         },
         {
-          "player": "CHI@MIA Total (U 43.5) (CHI @ MIA)",
+          "player": "CHI@MIA Total (O 42.5) (CHI @ MIA)",
           "market_type": "total",
           "model_win_prob": 0.52,
           "projected_mean_mu": 42.5,
           "projected_variance_sigma2": 0,
-          "base_line": 43.5,
-          "base_odds_over": -116,
-          "base_odds_under": -104,
-          "alt_line": 48.0,
+          "base_line": 42.5,
+          "base_odds_over": -110,
+          "base_odds_under": -110,
+          "alt_line": 38.0,
           "alt_odds_over": -165
         }
       ]
@@ -404,9 +404,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 38.7,
-        "wind_mph": 4.8,
-        "pressure_hpa": 1006.0,
+        "temperature_f": 47.3,
+        "wind_mph": 3.2,
+        "pressure_hpa": 1004.1,
         "is_dome": false,
         "elevation_m": 148
       },
@@ -482,9 +482,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 45.9,
-        "wind_mph": 8.1,
-        "pressure_hpa": 1020.7,
+        "temperature_f": 46.7,
+        "wind_mph": 6.3,
+        "pressure_hpa": 1020.5,
         "is_dome": false,
         "elevation_m": 2
       },
@@ -514,27 +514,27 @@
       },
       "props_board": [
         {
-          "player": "DEN Spread (-3.0) (DEN @ NYJ)",
+          "player": "DEN Spread (-2.5) (DEN @ NYJ)",
           "market_type": "spread",
           "model_win_prob": 0.5007,
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
-          "base_line": -3.0,
-          "base_odds_over": -110,
+          "base_line": -2.5,
+          "base_odds_over": -115,
           "base_odds_under": -110,
-          "alt_line": -5.5,
+          "alt_line": -5.0,
           "alt_odds_over": -165
         },
         {
-          "player": "NYJ Spread (+3.0) (NYJ vs DEN)",
+          "player": "NYJ Spread (+2.5) (NYJ vs DEN)",
           "market_type": "spread",
           "model_win_prob": 0.4993,
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
-          "base_line": 3.0,
-          "base_odds_over": -110,
+          "base_line": 2.5,
+          "base_odds_over": -105,
           "base_odds_under": -110,
-          "alt_line": 0.5,
+          "alt_line": 0.0,
           "alt_odds_over": -165
         },
         {
@@ -562,7 +562,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 996.0,
+        "pressure_hpa": 995.1,
         "is_dome": true,
         "elevation_m": 183
       },
@@ -598,7 +598,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": -8.5,
-          "base_odds_over": -110,
+          "base_odds_over": 100,
           "base_odds_under": -110,
           "alt_line": -11.0,
           "alt_odds_over": -165
@@ -610,7 +610,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": 8.5,
-          "base_odds_over": -110,
+          "base_odds_over": -120,
           "base_odds_under": -110,
           "alt_line": 6.0,
           "alt_odds_over": -165
@@ -638,9 +638,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 44.5,
-        "wind_mph": 5.4,
-        "pressure_hpa": 1015.9,
+        "temperature_f": 51.7,
+        "wind_mph": 6.3,
+        "pressure_hpa": 1014.4,
         "is_dome": false,
         "elevation_m": 60
       },
@@ -716,9 +716,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 45.8,
-        "wind_mph": 7.0,
-        "pressure_hpa": 1022.2,
+        "temperature_f": 48.2,
+        "wind_mph": 6.0,
+        "pressure_hpa": 1021.7,
         "is_dome": false,
         "elevation_m": 12
       },
@@ -796,7 +796,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 948.4,
+        "pressure_hpa": 948.8,
         "is_dome": true,
         "elevation_m": 610
       },
@@ -826,27 +826,27 @@
       },
       "props_board": [
         {
-          "player": "LV Spread (-3.5) (LV vs LAC)",
+          "player": "LV Spread (-2.5) (LV vs LAC)",
           "market_type": "spread",
           "model_win_prob": 0.4987,
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
-          "base_line": -3.5,
-          "base_odds_over": 100,
+          "base_line": -2.5,
+          "base_odds_over": -120,
           "base_odds_under": -110,
-          "alt_line": -6.0,
+          "alt_line": -5.0,
           "alt_odds_over": -165
         },
         {
-          "player": "LAC Spread (+3.5) (LAC @ LV)",
+          "player": "LAC Spread (+2.5) (LAC @ LV)",
           "market_type": "spread",
           "model_win_prob": 0.5013,
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
-          "base_line": 3.5,
-          "base_odds_over": -120,
+          "base_line": 2.5,
+          "base_odds_over": 100,
           "base_odds_under": -110,
-          "alt_line": 1.0,
+          "alt_line": 0.0,
           "alt_odds_over": -165
         },
         {
@@ -872,9 +872,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 42.1,
-        "wind_mph": 2.2,
-        "pressure_hpa": 1027.8,
+        "temperature_f": 60.7,
+        "wind_mph": 10.4,
+        "pressure_hpa": 1026.8,
         "is_dome": false,
         "elevation_m": 7
       },
@@ -934,8 +934,8 @@
           "projected_mean_mu": 42.6,
           "projected_variance_sigma2": 0,
           "base_line": 46.5,
-          "base_odds_over": -105,
-          "base_odds_under": -115,
+          "base_odds_over": -110,
+          "base_odds_under": -110,
           "alt_line": 51.0,
           "alt_odds_over": -165
         }
@@ -950,9 +950,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 50.6,
-        "wind_mph": 13.6,
-        "pressure_hpa": 1018.0,
+        "temperature_f": 54.2,
+        "wind_mph": 22.9,
+        "pressure_hpa": 1017.7,
         "is_dome": false,
         "elevation_m": 4
       },
@@ -1028,9 +1028,9 @@
       "kickoff_local_hour": 19,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 35.0,
-        "wind_mph": 9.1,
-        "pressure_hpa": 992.9,
+        "temperature_f": 41.8,
+        "wind_mph": 7.2,
+        "pressure_hpa": 993.3,
         "is_dome": false,
         "elevation_m": 195
       },
@@ -1066,7 +1066,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": -2.5,
-          "base_odds_over": -106,
+          "base_odds_over": -110,
           "base_odds_under": -110,
           "alt_line": -5.0,
           "alt_odds_over": -165
@@ -1078,7 +1078,7 @@
           "projected_mean_mu": 0,
           "projected_variance_sigma2": 0,
           "base_line": 2.5,
-          "base_odds_over": -114,
+          "base_odds_over": -110,
           "base_odds_under": -110,
           "alt_line": 0.0,
           "alt_odds_over": -165
@@ -1106,9 +1106,9 @@
       "kickoff_local_hour": 20,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 67.3,
-        "wind_mph": 6.2,
-        "pressure_hpa": 1020.0,
+        "temperature_f": 68.2,
+        "wind_mph": 7.5,
+        "pressure_hpa": 1019.2,
         "is_dome": false,
         "elevation_m": 5
       },
@@ -1171,6 +1171,1098 @@
           "base_odds_over": -105,
           "base_odds_under": -115,
           "alt_line": 36.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "SF_LAC_2026",
+      "league": "NFL",
+      "home_team": "LAC",
+      "away_team": "SF",
+      "commence_time": "2026-12-18T01:15:00Z",
+      "kickoff_local_hour": 17,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 72.0,
+        "wind_mph": 0.0,
+        "pressure_hpa": 1017.8,
+        "is_dome": true,
+        "elevation_m": 40
+      },
+      "circadian_payload": {
+        "away_travel_miles": 313.5,
+        "away_tz_shift": 0,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": 0.048,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": -0.4,
+          "closing_rank_pct": 0.76,
+          "active_win_streak": 3,
+          "opp_rz_dvoa": -0.15
+        },
+        "away": {
+          "net_epa_per_play": 0.105,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": 0.1,
+          "closing_rank_pct": 0.79,
+          "active_win_streak": 2,
+          "opp_rz_dvoa": -0.12
+        }
+      },
+      "props_board": [
+        {
+          "player": "LAC Spread (+13.5) (LAC vs SF)",
+          "market_type": "spread",
+          "model_win_prob": 0.4994,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 13.5,
+          "base_odds_over": 100,
+          "base_odds_under": -110,
+          "alt_line": 11.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "SF Spread (-13.5) (SF @ LAC)",
+          "market_type": "spread",
+          "model_win_prob": 0.5006,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -13.5,
+          "base_odds_over": -120,
+          "base_odds_under": -110,
+          "alt_line": -16.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "SF@LAC Total (U 46.5) (SF @ LAC)",
+          "market_type": "total",
+          "model_win_prob": 0.68,
+          "projected_mean_mu": 42.7,
+          "projected_variance_sigma2": 0,
+          "base_line": 46.5,
+          "base_odds_over": -105,
+          "base_odds_under": -115,
+          "alt_line": 51.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "SEA_PHI_2026",
+      "league": "NFL",
+      "home_team": "PHI",
+      "away_team": "SEA",
+      "commence_time": "2026-12-19T22:00:00Z",
+      "kickoff_local_hour": 17,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 48.2,
+        "wind_mph": 6.0,
+        "pressure_hpa": 1021.7,
+        "is_dome": false,
+        "elevation_m": 12
+      },
+      "circadian_payload": {
+        "away_travel_miles": 2374.9,
+        "away_tz_shift": 3,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": 0.118,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": -0.2,
+          "closing_rank_pct": 0.85,
+          "active_win_streak": 4,
+          "opp_rz_dvoa": -0.15
+        },
+        "away": {
+          "net_epa_per_play": 0.015,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": 0.2,
+          "closing_rank_pct": 0.56,
+          "active_win_streak": 1,
+          "opp_rz_dvoa": 0.01
+        }
+      },
+      "props_board": [
+        {
+          "player": "PHI Spread (+7.5) (PHI vs SEA)",
+          "market_type": "spread",
+          "model_win_prob": 0.501,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 7.5,
+          "base_odds_over": 100,
+          "base_odds_under": -110,
+          "alt_line": 5.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "SEA Spread (-7.5) (SEA @ PHI)",
+          "market_type": "spread",
+          "model_win_prob": 0.499,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -7.5,
+          "base_odds_over": -120,
+          "base_odds_under": -110,
+          "alt_line": -10.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "SEA@PHI Total (O 40.5) (SEA @ PHI)",
+          "market_type": "total",
+          "model_win_prob": 0.68,
+          "projected_mean_mu": 42.6,
+          "projected_variance_sigma2": 0,
+          "base_line": 40.5,
+          "base_odds_over": -115,
+          "base_odds_under": -105,
+          "alt_line": 36.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "CHI_BUF_2026",
+      "league": "NFL",
+      "home_team": "BUF",
+      "away_team": "CHI",
+      "commence_time": "2026-12-20T01:20:00Z",
+      "kickoff_local_hour": 20,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 42.9,
+        "wind_mph": 16.3,
+        "pressure_hpa": 990.7,
+        "is_dome": false,
+        "elevation_m": 182
+      },
+      "circadian_payload": {
+        "away_travel_miles": 455.3,
+        "away_tz_shift": 1,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": 0.125,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": -0.4,
+          "closing_rank_pct": 0.865,
+          "active_win_streak": 4,
+          "opp_rz_dvoa": -0.16
+        },
+        "away": {
+          "net_epa_per_play": 0.012,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": 0.5,
+          "closing_rank_pct": 0.45,
+          "active_win_streak": 0,
+          "opp_rz_dvoa": 0.04
+        }
+      },
+      "props_board": [
+        {
+          "player": "BUF Spread (-2.5) (BUF vs CHI)",
+          "market_type": "spread",
+          "model_win_prob": 0.5011,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -2.5,
+          "base_odds_over": -105,
+          "base_odds_under": -110,
+          "alt_line": -5.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "CHI Spread (+2.5) (CHI @ BUF)",
+          "market_type": "spread",
+          "model_win_prob": 0.4989,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 2.5,
+          "base_odds_over": -115,
+          "base_odds_under": -110,
+          "alt_line": 0.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "CHI@BUF Total (U 51.5) (CHI @ BUF)",
+          "market_type": "total",
+          "model_win_prob": 0.68,
+          "projected_mean_mu": 42.6,
+          "projected_variance_sigma2": 0,
+          "base_line": 51.5,
+          "base_odds_over": -115,
+          "base_odds_under": -105,
+          "alt_line": 56.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "ATL_WAS_2026",
+      "league": "NFL",
+      "home_team": "WAS",
+      "away_team": "ATL",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "kickoff_local_hour": 13,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 51.7,
+        "wind_mph": 6.3,
+        "pressure_hpa": 1014.4,
+        "is_dome": false,
+        "elevation_m": 60
+      },
+      "circadian_payload": {
+        "away_travel_miles": 549.8,
+        "away_tz_shift": 0,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": 0.11,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": -0.3,
+          "closing_rank_pct": 0.805,
+          "active_win_streak": 3,
+          "opp_rz_dvoa": -0.13
+        },
+        "away": {
+          "net_epa_per_play": 0.035,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": -0.2,
+          "closing_rank_pct": 0.61,
+          "active_win_streak": 2,
+          "opp_rz_dvoa": -0.05
+        }
+      },
+      "props_board": [
+        {
+          "player": "ATL Spread (+5.5) (ATL @ WAS)",
+          "market_type": "spread",
+          "model_win_prob": 0.4993,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 5.5,
+          "base_odds_over": -110,
+          "base_odds_under": -110,
+          "alt_line": 3.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "WAS Spread (-5.5) (WAS vs ATL)",
+          "market_type": "spread",
+          "model_win_prob": 0.5008,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -5.5,
+          "base_odds_over": -110,
+          "base_odds_under": -110,
+          "alt_line": -8.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "ATL@WAS Total (O 41.5) (ATL @ WAS)",
+          "market_type": "total",
+          "model_win_prob": 0.52,
+          "projected_mean_mu": 42.6,
+          "projected_variance_sigma2": 0,
+          "base_line": 41.5,
+          "base_odds_over": -115,
+          "base_odds_under": -105,
+          "alt_line": 37.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "BAL_PIT_2026",
+      "league": "NFL",
+      "home_team": "PIT",
+      "away_team": "BAL",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "kickoff_local_hour": 13,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 44.7,
+        "wind_mph": 6.8,
+        "pressure_hpa": 993.5,
+        "is_dome": false,
+        "elevation_m": 223
+      },
+      "circadian_payload": {
+        "away_travel_miles": 197.2,
+        "away_tz_shift": 0,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": 0.065,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": -0.6,
+          "closing_rank_pct": 0.84,
+          "active_win_streak": 3,
+          "opp_rz_dvoa": -0.19
+        },
+        "away": {
+          "net_epa_per_play": 0.145,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": -0.3,
+          "closing_rank_pct": 0.89,
+          "active_win_streak": 3,
+          "opp_rz_dvoa": -0.18
+        }
+      },
+      "props_board": [
+        {
+          "player": "BAL Spread (+2.5) (BAL @ PIT)",
+          "market_type": "spread",
+          "model_win_prob": 0.5008,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 2.5,
+          "base_odds_over": 100,
+          "base_odds_under": -110,
+          "alt_line": 0.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "PIT Spread (-2.5) (PIT vs BAL)",
+          "market_type": "spread",
+          "model_win_prob": 0.4992,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -2.5,
+          "base_odds_over": -120,
+          "base_odds_under": -110,
+          "alt_line": -5.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "BAL@PIT Total (O 40.5) (BAL @ PIT)",
+          "market_type": "total",
+          "model_win_prob": 0.68,
+          "projected_mean_mu": 42.7,
+          "projected_variance_sigma2": 0,
+          "base_line": 40.5,
+          "base_odds_over": -105,
+          "base_odds_under": -115,
+          "alt_line": 36.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "CIN_CAR_2026",
+      "league": "NFL",
+      "home_team": "CAR",
+      "away_team": "CIN",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "kickoff_local_hour": 13,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 58.0,
+        "wind_mph": 3.1,
+        "pressure_hpa": 996.3,
+        "is_dome": false,
+        "elevation_m": 215
+      },
+      "circadian_payload": {
+        "away_travel_miles": 334.9,
+        "away_tz_shift": 0,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": -0.11,
+          "qb_replacement_delta": -2.5,
+          "turnover_reg_delta": 0.6,
+          "closing_rank_pct": 0.22,
+          "active_win_streak": 0,
+          "opp_rz_dvoa": 0.14
+        },
+        "away": {
+          "net_epa_per_play": 0.068,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": -0.1,
+          "closing_rank_pct": 0.64,
+          "active_win_streak": 1,
+          "opp_rz_dvoa": -0.08
+        }
+      },
+      "props_board": [
+        {
+          "player": "CAR Spread (+3.5) (CAR vs CIN)",
+          "market_type": "spread",
+          "model_win_prob": 0.4982,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 3.5,
+          "base_odds_over": -110,
+          "base_odds_under": -110,
+          "alt_line": 1.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "CIN Spread (-3.5) (CIN @ CAR)",
+          "market_type": "spread",
+          "model_win_prob": 0.5018,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -3.5,
+          "base_odds_over": -110,
+          "base_odds_under": -110,
+          "alt_line": -6.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "CIN@CAR Total (U 51.5) (CIN @ CAR)",
+          "market_type": "total",
+          "model_win_prob": 0.68,
+          "projected_mean_mu": 42.5,
+          "projected_variance_sigma2": 0,
+          "base_line": 51.5,
+          "base_odds_over": -110,
+          "base_odds_under": -110,
+          "alt_line": 56.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "CLE_NYG_2026",
+      "league": "NFL",
+      "home_team": "NYG",
+      "away_team": "CLE",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "kickoff_local_hour": 13,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 46.7,
+        "wind_mph": 6.3,
+        "pressure_hpa": 1020.5,
+        "is_dome": false,
+        "elevation_m": 2
+      },
+      "circadian_payload": {
+        "away_travel_miles": 399.4,
+        "away_tz_shift": 0,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": -0.088,
+          "qb_replacement_delta": -1.5,
+          "turnover_reg_delta": 0.3,
+          "closing_rank_pct": 0.28,
+          "active_win_streak": 0,
+          "opp_rz_dvoa": 0.09
+        },
+        "away": {
+          "net_epa_per_play": -0.075,
+          "qb_replacement_delta": -3.0,
+          "turnover_reg_delta": 0.4,
+          "closing_rank_pct": 0.35,
+          "active_win_streak": 0,
+          "opp_rz_dvoa": 0.09
+        }
+      },
+      "props_board": [
+        {
+          "player": "CLE Spread (+3.0) (CLE @ NYG)",
+          "market_type": "spread",
+          "model_win_prob": 0.5001,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 3.0,
+          "base_odds_over": -120,
+          "base_odds_under": -110,
+          "alt_line": 0.5,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "NYG Spread (-3.0) (NYG vs CLE)",
+          "market_type": "spread",
+          "model_win_prob": 0.4999,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -3.0,
+          "base_odds_over": 100,
+          "base_odds_under": -110,
+          "alt_line": -5.5,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "CLE@NYG Total (O 41.5) (CLE @ NYG)",
+          "market_type": "total",
+          "model_win_prob": 0.52,
+          "projected_mean_mu": 42.3,
+          "projected_variance_sigma2": 0,
+          "base_line": 41.5,
+          "base_odds_over": -110,
+          "base_odds_under": -110,
+          "alt_line": 37.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "MIA_GB_2026",
+      "league": "NFL",
+      "home_team": "GB",
+      "away_team": "MIA",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "kickoff_local_hour": 12,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 41.8,
+        "wind_mph": 7.2,
+        "pressure_hpa": 993.3,
+        "is_dome": false,
+        "elevation_m": 195
+      },
+      "circadian_payload": {
+        "away_travel_miles": 1353.6,
+        "away_tz_shift": -1,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": 0.078,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": -0.2,
+          "closing_rank_pct": 0.74,
+          "active_win_streak": 1,
+          "opp_rz_dvoa": -0.11
+        },
+        "away": {
+          "net_epa_per_play": 0.025,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": 0.1,
+          "closing_rank_pct": 0.55,
+          "active_win_streak": 1,
+          "opp_rz_dvoa": -0.03
+        }
+      },
+      "props_board": [
+        {
+          "player": "GB Spread (-14.5) (GB vs MIA)",
+          "market_type": "spread",
+          "model_win_prob": 0.5005,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -14.5,
+          "base_odds_over": -105,
+          "base_odds_under": -110,
+          "alt_line": -17.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "MIA Spread (+14.5) (MIA @ GB)",
+          "market_type": "spread",
+          "model_win_prob": 0.4995,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 14.5,
+          "base_odds_over": -115,
+          "base_odds_under": -110,
+          "alt_line": 12.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "MIA@GB Total (O 42.5) (MIA @ GB)",
+          "market_type": "total",
+          "model_win_prob": 0.52,
+          "projected_mean_mu": 42.6,
+          "projected_variance_sigma2": 0,
+          "base_line": 42.5,
+          "base_odds_over": -115,
+          "base_odds_under": -105,
+          "alt_line": 38.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "JAX_HOU_2026",
+      "league": "NFL",
+      "home_team": "HOU",
+      "away_team": "JAX",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "kickoff_local_hour": 12,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 72.0,
+        "wind_mph": 0.0,
+        "pressure_hpa": 1020.2,
+        "is_dome": true,
+        "elevation_m": 15
+      },
+      "circadian_payload": {
+        "away_travel_miles": 824.8,
+        "away_tz_shift": -1,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": 0.052,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": -0.3,
+          "closing_rank_pct": 0.71,
+          "active_win_streak": 1,
+          "opp_rz_dvoa": -0.09
+        },
+        "away": {
+          "net_epa_per_play": -0.045,
+          "qb_replacement_delta": -1.5,
+          "turnover_reg_delta": 0.4,
+          "closing_rank_pct": 0.38,
+          "active_win_streak": 0,
+          "opp_rz_dvoa": 0.08
+        }
+      },
+      "props_board": [
+        {
+          "player": "HOU Spread (+1.5) (HOU vs JAX)",
+          "market_type": "spread",
+          "model_win_prob": 0.501,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 1.5,
+          "base_odds_over": -115,
+          "base_odds_under": -110,
+          "alt_line": -1.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "JAX Spread (-1.5) (JAX @ HOU)",
+          "market_type": "spread",
+          "model_win_prob": 0.499,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -1.5,
+          "base_odds_over": -105,
+          "base_odds_under": -110,
+          "alt_line": -4.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "JAX@HOU Total (U 47.5) (JAX @ HOU)",
+          "market_type": "total",
+          "model_win_prob": 0.68,
+          "projected_mean_mu": 42.5,
+          "projected_variance_sigma2": 0,
+          "base_line": 47.5,
+          "base_odds_over": -115,
+          "base_odds_under": -105,
+          "alt_line": 52.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "IND_TEN_2026",
+      "league": "NFL",
+      "home_team": "TEN",
+      "away_team": "IND",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "kickoff_local_hour": 12,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 53.2,
+        "wind_mph": 2.8,
+        "pressure_hpa": 1007.4,
+        "is_dome": false,
+        "elevation_m": 130
+      },
+      "circadian_payload": {
+        "away_travel_miles": 250.5,
+        "away_tz_shift": -1,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": -0.09,
+          "qb_replacement_delta": -2.0,
+          "turnover_reg_delta": 0.5,
+          "closing_rank_pct": 0.26,
+          "active_win_streak": 0,
+          "opp_rz_dvoa": 0.12
+        },
+        "away": {
+          "net_epa_per_play": -0.01,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": 0.1,
+          "closing_rank_pct": 0.52,
+          "active_win_streak": 0,
+          "opp_rz_dvoa": 0.01
+        }
+      },
+      "props_board": [
+        {
+          "player": "IND Spread (+1.5) (IND @ TEN)",
+          "market_type": "spread",
+          "model_win_prob": 0.5008,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 1.5,
+          "base_odds_over": -105,
+          "base_odds_under": -110,
+          "alt_line": -1.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "TEN Spread (-1.5) (TEN vs IND)",
+          "market_type": "spread",
+          "model_win_prob": 0.4992,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -1.5,
+          "base_odds_over": -115,
+          "base_odds_under": -110,
+          "alt_line": -4.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "IND@TEN Total (U 46.5) (IND @ TEN)",
+          "market_type": "total",
+          "model_win_prob": 0.68,
+          "projected_mean_mu": 42.4,
+          "projected_variance_sigma2": 0,
+          "base_line": 46.5,
+          "base_odds_over": 100,
+          "base_odds_under": -120,
+          "alt_line": 51.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "NO_TB_2026",
+      "league": "NFL",
+      "home_team": "TB",
+      "away_team": "NO",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "kickoff_local_hour": 13,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 80.9,
+        "wind_mph": 5.2,
+        "pressure_hpa": 1016.6,
+        "is_dome": false,
+        "elevation_m": 12
+      },
+      "circadian_payload": {
+        "away_travel_miles": 477.9,
+        "away_tz_shift": 1,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": 0.085,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": -0.4,
+          "closing_rank_pct": 0.812,
+          "active_win_streak": 2,
+          "opp_rz_dvoa": -0.12
+        },
+        "away": {
+          "net_epa_per_play": -0.055,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": 0.2,
+          "closing_rank_pct": 0.41,
+          "active_win_streak": 0,
+          "opp_rz_dvoa": 0.05
+        }
+      },
+      "props_board": [
+        {
+          "player": "NO Spread (+5.5) (NO @ TB)",
+          "market_type": "spread",
+          "model_win_prob": 0.4986,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 5.5,
+          "base_odds_over": -115,
+          "base_odds_under": -110,
+          "alt_line": 3.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "TB Spread (-5.5) (TB vs NO)",
+          "market_type": "spread",
+          "model_win_prob": 0.5014,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -5.5,
+          "base_odds_over": -105,
+          "base_odds_under": -110,
+          "alt_line": -8.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "NO@TB Total (O 42.5) (NO @ TB)",
+          "market_type": "total",
+          "model_win_prob": 0.52,
+          "projected_mean_mu": 42.5,
+          "projected_variance_sigma2": 0,
+          "base_line": 42.5,
+          "base_odds_over": -115,
+          "base_odds_under": -105,
+          "alt_line": 38.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "NYJ_ARI_2026",
+      "league": "NFL",
+      "home_team": "ARI",
+      "away_team": "NYJ",
+      "commence_time": "2026-12-20T21:05:00Z",
+      "kickoff_local_hour": 14,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 72.0,
+        "wind_mph": 0.0,
+        "pressure_hpa": 982.0,
+        "is_dome": true,
+        "elevation_m": 328
+      },
+      "circadian_payload": {
+        "away_travel_miles": 2144.0,
+        "away_tz_shift": -2,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": -0.015,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": 0.1,
+          "closing_rank_pct": 0.48,
+          "active_win_streak": 1,
+          "opp_rz_dvoa": 0.02
+        },
+        "away": {
+          "net_epa_per_play": -0.03,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": 0.1,
+          "closing_rank_pct": 0.46,
+          "active_win_streak": 0,
+          "opp_rz_dvoa": 0.02
+        }
+      },
+      "props_board": [
+        {
+          "player": "ARI Spread (+3.0) (ARI vs NYJ)",
+          "market_type": "spread",
+          "model_win_prob": 0.5001,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 3.0,
+          "base_odds_over": -110,
+          "base_odds_under": -110,
+          "alt_line": 0.5,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "NYJ Spread (-3.0) (NYJ @ ARI)",
+          "market_type": "spread",
+          "model_win_prob": 0.4999,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -3.0,
+          "base_odds_over": -110,
+          "base_odds_under": -110,
+          "alt_line": -5.5,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "NYJ@ARI Total (U 45.5) (NYJ @ ARI)",
+          "market_type": "total",
+          "model_win_prob": 0.68,
+          "projected_mean_mu": 42.5,
+          "projected_variance_sigma2": 0,
+          "base_line": 45.5,
+          "base_odds_over": -115,
+          "base_odds_under": -105,
+          "alt_line": 50.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "DAL_LAR_2026",
+      "league": "NFL",
+      "home_team": "LAR",
+      "away_team": "DAL",
+      "commence_time": "2026-12-20T21:25:00Z",
+      "kickoff_local_hour": 13,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 72.0,
+        "wind_mph": 0.0,
+        "pressure_hpa": 1017.8,
+        "is_dome": true,
+        "elevation_m": 40
+      },
+      "circadian_payload": {
+        "away_travel_miles": 1226.8,
+        "away_tz_shift": -2,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": 0.038,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": 0.0,
+          "closing_rank_pct": 0.62,
+          "active_win_streak": 2,
+          "opp_rz_dvoa": -0.04
+        },
+        "away": {
+          "net_epa_per_play": -0.02,
+          "qb_replacement_delta": -3.5,
+          "turnover_reg_delta": 0.3,
+          "closing_rank_pct": 0.49,
+          "active_win_streak": 0,
+          "opp_rz_dvoa": 0.06
+        }
+      },
+      "props_board": [
+        {
+          "player": "DAL Spread (+6.5) (DAL @ LAR)",
+          "market_type": "spread",
+          "model_win_prob": 0.4994,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 6.5,
+          "base_odds_over": -115,
+          "base_odds_under": -110,
+          "alt_line": 4.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "LAR Spread (-6.5) (LAR vs DAL)",
+          "market_type": "spread",
+          "model_win_prob": 0.5006,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -6.5,
+          "base_odds_over": -105,
+          "base_odds_under": -110,
+          "alt_line": -9.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "DAL@LAR Total (U 51.5) (DAL @ LAR)",
+          "market_type": "total",
+          "model_win_prob": 0.68,
+          "projected_mean_mu": 42.5,
+          "projected_variance_sigma2": 0,
+          "base_line": 51.5,
+          "base_odds_over": -105,
+          "base_odds_under": -115,
+          "alt_line": 56.0,
+          "alt_odds_over": -165
+        }
+      ]
+    },
+    {
+      "game_id": "DEN_LV_2026",
+      "league": "NFL",
+      "home_team": "LV",
+      "away_team": "DEN",
+      "commence_time": "2026-12-20T21:25:00Z",
+      "kickoff_local_hour": 13,
+      "expected_plays": 126,
+      "environmental_payload": {
+        "temperature_f": 72.0,
+        "wind_mph": 0.0,
+        "pressure_hpa": 948.8,
+        "is_dome": true,
+        "elevation_m": 610
+      },
+      "circadian_payload": {
+        "away_travel_miles": 608.3,
+        "away_tz_shift": -1,
+        "rest_differential_days": 0,
+        "short_week_flag": 0
+      },
+      "team_telemetry": {
+        "home": {
+          "net_epa_per_play": -0.085,
+          "qb_replacement_delta": -2.0,
+          "turnover_reg_delta": 0.5,
+          "closing_rank_pct": 0.29,
+          "active_win_streak": 0,
+          "opp_rz_dvoa": 0.11
+        },
+        "away": {
+          "net_epa_per_play": 0.042,
+          "qb_replacement_delta": 0.0,
+          "turnover_reg_delta": 0.2,
+          "closing_rank_pct": 0.781,
+          "active_win_streak": 2,
+          "opp_rz_dvoa": -0.18
+        }
+      },
+      "props_board": [
+        {
+          "player": "DEN Spread (-4.5) (DEN @ LV)",
+          "market_type": "spread",
+          "model_win_prob": 0.5013,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": -4.5,
+          "base_odds_over": -120,
+          "base_odds_under": -110,
+          "alt_line": -7.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "LV Spread (+4.5) (LV vs DEN)",
+          "market_type": "spread",
+          "model_win_prob": 0.4987,
+          "projected_mean_mu": 0,
+          "projected_variance_sigma2": 0,
+          "base_line": 4.5,
+          "base_odds_over": 100,
+          "base_odds_under": -110,
+          "alt_line": 2.0,
+          "alt_odds_over": -165
+        },
+        {
+          "player": "DEN@LV Total (U 43.5) (DEN @ LV)",
+          "market_type": "total",
+          "model_win_prob": 0.52,
+          "projected_mean_mu": 42.5,
+          "projected_variance_sigma2": 0,
+          "base_line": 43.5,
+          "base_odds_over": -120,
+          "base_odds_under": 100,
+          "alt_line": 48.0,
           "alt_odds_over": -165
         }
       ]
