@@ -2,7 +2,7 @@
   "slate_info": {
     "league": "NFL",
     "week": 10,
-    "last_updated": "2026-12-10T09:51:26Z"
+    "last_updated": "2026-12-10T13:19:43Z"
   },
   "games": [
     {
@@ -14,9 +14,9 @@
       "kickoff_local_hour": 20,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 31.2,
-        "wind_mph": 4.3,
-        "pressure_hpa": 1006.3,
+        "temperature_f": 31.4,
+        "wind_mph": 0.9,
+        "pressure_hpa": 1005.7,
         "is_dome": false,
         "elevation_m": 78
       },
@@ -76,8 +76,8 @@
           "projected_mean_mu": 42.5,
           "projected_variance_sigma2": 0,
           "base_line": 39.5,
-          "base_odds_over": -110,
-          "base_odds_under": -110,
+          "base_odds_over": -114,
+          "base_odds_under": -106,
           "alt_line": 35.0,
           "alt_odds_over": -165
         }
@@ -92,9 +92,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 33.0,
-        "wind_mph": 5.9,
-        "pressure_hpa": 989.9,
+        "temperature_f": 31.5,
+        "wind_mph": 6.3,
+        "pressure_hpa": 989.6,
         "is_dome": false,
         "elevation_m": 177
       },
@@ -170,9 +170,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 39.5,
-        "wind_mph": 5.4,
-        "pressure_hpa": 1014.4,
+        "temperature_f": 39.9,
+        "wind_mph": 3.6,
+        "pressure_hpa": 1013.7,
         "is_dome": false,
         "elevation_m": 10
       },
@@ -248,9 +248,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 47.0,
-        "wind_mph": 4.8,
-        "pressure_hpa": 987.9,
+        "temperature_f": 48.0,
+        "wind_mph": 2.1,
+        "pressure_hpa": 986.5,
         "is_dome": false,
         "elevation_m": 215
       },
@@ -326,9 +326,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 73.3,
-        "wind_mph": 2.5,
-        "pressure_hpa": 1014.1,
+        "temperature_f": 76.5,
+        "wind_mph": 5.9,
+        "pressure_hpa": 1015.1,
         "is_dome": false,
         "elevation_m": 3
       },
@@ -404,9 +404,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 31.3,
-        "wind_mph": 4.1,
-        "pressure_hpa": 994.3,
+        "temperature_f": 28.2,
+        "wind_mph": 0.9,
+        "pressure_hpa": 993.1,
         "is_dome": false,
         "elevation_m": 148
       },
@@ -482,9 +482,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 35.0,
-        "wind_mph": 2.3,
-        "pressure_hpa": 1016.4,
+        "temperature_f": 37.0,
+        "wind_mph": 2.7,
+        "pressure_hpa": 1015.1,
         "is_dome": false,
         "elevation_m": 2
       },
@@ -562,7 +562,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 988.1,
+        "pressure_hpa": 987.3,
         "is_dome": true,
         "elevation_m": 183
       },
@@ -638,9 +638,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 40.5,
-        "wind_mph": 3.6,
-        "pressure_hpa": 1006.4,
+        "temperature_f": 41.5,
+        "wind_mph": 2.6,
+        "pressure_hpa": 1005.6,
         "is_dome": false,
         "elevation_m": 60
       },
@@ -716,9 +716,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 37.7,
-        "wind_mph": 4.0,
-        "pressure_hpa": 1016.1,
+        "temperature_f": 38.3,
+        "wind_mph": 4.6,
+        "pressure_hpa": 1014.6,
         "is_dome": false,
         "elevation_m": 12
       },
@@ -796,7 +796,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 948.6,
+        "pressure_hpa": 946.1,
         "is_dome": true,
         "elevation_m": 610
       },
@@ -872,9 +872,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 42.4,
-        "wind_mph": 2.8,
-        "pressure_hpa": 1025.4,
+        "temperature_f": 39.5,
+        "wind_mph": 4.7,
+        "pressure_hpa": 1023.9,
         "is_dome": false,
         "elevation_m": 7
       },
@@ -950,9 +950,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 51.3,
-        "wind_mph": 8.3,
-        "pressure_hpa": 1016.8,
+        "temperature_f": 51.6,
+        "wind_mph": 13.3,
+        "pressure_hpa": 1011.1,
         "is_dome": false,
         "elevation_m": 4
       },
@@ -1028,9 +1028,9 @@
       "kickoff_local_hour": 19,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 31.7,
-        "wind_mph": 5.5,
-        "pressure_hpa": 984.5,
+        "temperature_f": 33.4,
+        "wind_mph": 2.6,
+        "pressure_hpa": 984.9,
         "is_dome": false,
         "elevation_m": 195
       },
@@ -1106,9 +1106,9 @@
       "kickoff_local_hour": 20,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 60.7,
-        "wind_mph": 5.8,
-        "pressure_hpa": 1012.5,
+        "temperature_f": 60.8,
+        "wind_mph": 2.9,
+        "pressure_hpa": 1013.3,
         "is_dome": false,
         "elevation_m": 5
       },
@@ -1186,7 +1186,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 1018.1,
+        "pressure_hpa": 1017.1,
         "is_dome": true,
         "elevation_m": 40
       },
@@ -1262,9 +1262,9 @@
       "kickoff_local_hour": 17,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 37.7,
-        "wind_mph": 4.0,
-        "pressure_hpa": 1016.1,
+        "temperature_f": 38.3,
+        "wind_mph": 4.6,
+        "pressure_hpa": 1014.6,
         "is_dome": false,
         "elevation_m": 12
       },
@@ -1340,9 +1340,9 @@
       "kickoff_local_hour": 20,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 32.2,
-        "wind_mph": 1.6,
-        "pressure_hpa": 985.3,
+        "temperature_f": 33.4,
+        "wind_mph": 6.4,
+        "pressure_hpa": 983.9,
         "is_dome": false,
         "elevation_m": 182
       },
@@ -1396,15 +1396,15 @@
           "alt_odds_over": -165
         },
         {
-          "player": "CHI@BUF Total (U 50.5) (CHI @ BUF)",
+          "player": "CHI@BUF Total (U 51.5) (CHI @ BUF)",
           "market_type": "total",
           "model_win_prob": 0.68,
           "projected_mean_mu": 42.6,
           "projected_variance_sigma2": 0,
-          "base_line": 50.5,
-          "base_odds_over": -110,
-          "base_odds_under": -110,
-          "alt_line": 55.0,
+          "base_line": 51.5,
+          "base_odds_over": -105,
+          "base_odds_under": -115,
+          "alt_line": 56.0,
           "alt_odds_over": -165
         }
       ]
@@ -1418,9 +1418,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 40.5,
-        "wind_mph": 3.6,
-        "pressure_hpa": 1006.4,
+        "temperature_f": 41.5,
+        "wind_mph": 2.6,
+        "pressure_hpa": 1005.6,
         "is_dome": false,
         "elevation_m": 60
       },
@@ -1496,9 +1496,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 32.8,
-        "wind_mph": 1.0,
-        "pressure_hpa": 985.1,
+        "temperature_f": 31.5,
+        "wind_mph": 3.5,
+        "pressure_hpa": 983.8,
         "is_dome": false,
         "elevation_m": 223
       },
@@ -1574,9 +1574,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 47.0,
-        "wind_mph": 4.8,
-        "pressure_hpa": 987.9,
+        "temperature_f": 48.0,
+        "wind_mph": 2.1,
+        "pressure_hpa": 986.5,
         "is_dome": false,
         "elevation_m": 215
       },
@@ -1652,9 +1652,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 35.0,
-        "wind_mph": 2.3,
-        "pressure_hpa": 1016.4,
+        "temperature_f": 37.0,
+        "wind_mph": 2.7,
+        "pressure_hpa": 1015.1,
         "is_dome": false,
         "elevation_m": 2
       },
@@ -1730,9 +1730,9 @@
       "kickoff_local_hour": 12,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 31.7,
-        "wind_mph": 5.5,
-        "pressure_hpa": 984.5,
+        "temperature_f": 33.4,
+        "wind_mph": 2.6,
+        "pressure_hpa": 984.9,
         "is_dome": false,
         "elevation_m": 195
       },
@@ -1810,7 +1810,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 1021.5,
+        "pressure_hpa": 1023.5,
         "is_dome": true,
         "elevation_m": 15
       },
@@ -1886,9 +1886,9 @@
       "kickoff_local_hour": 12,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 32.3,
-        "wind_mph": 4.0,
-        "pressure_hpa": 999.8,
+        "temperature_f": 31.1,
+        "wind_mph": 3.2,
+        "pressure_hpa": 998.5,
         "is_dome": false,
         "elevation_m": 130
       },
@@ -1964,9 +1964,9 @@
       "kickoff_local_hour": 13,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 73.3,
-        "wind_mph": 7.6,
-        "pressure_hpa": 1011.8,
+        "temperature_f": 73.4,
+        "wind_mph": 9.5,
+        "pressure_hpa": 1012.6,
         "is_dome": false,
         "elevation_m": 12
       },
@@ -2044,7 +2044,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 984.7,
+        "pressure_hpa": 983.2,
         "is_dome": true,
         "elevation_m": 328
       },
@@ -2122,7 +2122,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 1018.1,
+        "pressure_hpa": 1017.1,
         "is_dome": true,
         "elevation_m": 40
       },
@@ -2200,7 +2200,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 948.6,
+        "pressure_hpa": 946.1,
         "is_dome": true,
         "elevation_m": 610
       },
@@ -2278,7 +2278,7 @@
       "environmental_payload": {
         "temperature_f": 72.0,
         "wind_mph": 0.0,
-        "pressure_hpa": 982.3,
+        "pressure_hpa": 982.6,
         "is_dome": true,
         "elevation_m": 255
       },
@@ -2354,9 +2354,9 @@
       "kickoff_local_hour": 19,
       "expected_plays": 126,
       "environmental_payload": {
-        "temperature_f": 43.3,
-        "wind_mph": 14.4,
-        "pressure_hpa": 983.2,
+        "temperature_f": 37.2,
+        "wind_mph": 11.7,
+        "pressure_hpa": 986.0,
         "is_dome": false,
         "elevation_m": 250
       },
